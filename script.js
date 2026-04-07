@@ -3,7 +3,7 @@ const stories = [
     "aku masih mencintaimu... sampai sekarang, perasaan itu nggak pernah benar-benar pergi. bahkan setelah semua yang terjadi, setelah kepergian kamu tadi karena aku, setelah semua yang udah berubah, rasa ini tetap ada. tetap utuh. tetap dalam.",
     "aku pikir waktu bakal bantu aku melupakan kamu. aku pikir kesibukan bisa bikin aku berhenti mikirin kamu. aku pikir semua ini cuma fase yang nantinya akan hilang dengan sendirinya.",
     "tapi nyatanya, nggak.",
-    "kamu masih tinggal di sini. di hati aku. di sudut yang paling nggak bisa aku sentuh. dan sekeras apa pun aku berusaha untuk melupakan, kamu selalu berhasil muncul lagi. entah lewat mimpi, entah lewat kenangan kecil, atau lewat lagu-lagu yang dulu sering kamu putar. semuanya masih terekam jelas.",
+    "kamu masih tinggal di sini. di hati aku. di sudut yang paling nggak bisa aku sentuh. dan sekeras apa pun aku berusaha untuk melupakan, kamu selalu berhasil muncul lagi. entah lewat mimpi, entah lewat kenangan kecil, atau lewat kamu semangatin aku,kamu selalu ada buat aku. semuanya masih terekam jelas.",
     "setelah kamu pergi, hidup aku berubah. bukan cuma karena aku kehilangan seseorang, tapi karena aku kehilangan bagian dari diriku sendiri. kamu bukan cuma seseorang yang pernah hadir, kamu adalah seseorang yang pernah jadi bagian dari segalanya.",
     "kamu pernah jadi alasan aku bangun pagi dengan semangat, jadi alasan aku tersenyum tanpa alasan, jadi alasan aku merasa cukup, meskipun dunia lagi berat-beratnya.",
     "dan sekarang, setelah kamu pergi, aku jadi orang yang berbeda. aku belajar pura-pura bahagia. aku belajar berpura-pura kuat. aku belajar menyembunyikan luka di balik tawa. karena aku tau, nggak semua orang peduli, dan nggak semua orang mengerti.",
