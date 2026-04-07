@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Untuk Kamu yang Spesial...</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Lora:ital,wght@0,400;0,500;1,400;1,500&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Animated Background -->
+    <div class="bg-animation"></div>
+    <div id="particles-container"></div>
+
+    <div class="container">
+        <!-- Layar 1: Sambutan -->
+        <div class="screen active" id="screen-start">
+            <h1 class="title">Hai...</h1>
+            <p class="subtitle">Ada sesuatu yang pengen banget aku sampaikan ke kamu.</p>
+            <button class="btn-glow" onclick="startJourney()">Baca Pesannya ❤️</button>
+        </div>
+
+        <!-- Layar 2: Cerita Mengalir (Ketik) -->
+        <div class="screen" id="screen-story">
+            <div class="story-box">
+                <p id="typed-text"></p>
+            </div>
+            <button class="btn-glow btn-next" id="btn-next" onclick="nextStory()">Lanjut</button>
+        </div>
+
+        <!-- Layar 3: Pertanyaan & Foto -->
+        <div class="screen" id="screen-final">
+            <div class="photo-container">
+                <!-- Gunakan link gambar kamu disini -->
+                <img src="foto/WhatsApp Image 2026-03-04 at 16.49.26.jpeg" alt="Kenangan Kita" class="romantic-photo">
+                <div class="photo-caption">Tempat untuk foto terindah kita...</div>
+            </div>
+
+            <h1 class="final-text">Aku pengen balikan sama kamu lagi...<br><span>Kamu terima kan sayang?</span></h1>
+
+            <div class="actions">
+                <a href="https://api.whatsapp.com/send?phone=6288801946235&text=Iya%20sayang%2C%20aku%20mau%20balikan%20sama%20kamu!%20%E2%9D%A4%EF%B8%8F%20Aku%20juga%20kangen..."
+                    class="btn-yes"
+                    style="text-decoration: none; display: inline-flex; align-items: center; justify-content: center;">Iya,
+                    aku terima ❤️</a>
+                <button class="btn-no" id="btn-no">Enggak</button>
+            </div>
+        </div>
+
+        <!-- Layar 4: Jika Diterima -->
+        <div class="screen" id="screen-accepted">
+            <h1 class="title bounce-in">Terima Kasih Sayang! ❤️</h1>
+            <p class="subtitle">Aku janji akan jadi versi yang lebih baik dan nggak akan nyia-nyiain kamu lagi.</p>
+            <p class="subtitle">I love you! Selamanya.</p>
+            <a href="#" id="wa-link" class="btn-glow"
+                style="display:none; margin-top:20px; text-decoration:none;">Lanjut Chat ke WhatsApp</a>
+        </div>
+    </div>
+
+    <!-- Audio Player -->
+    <audio id="bgm" loop>
+        <source src="Zara Larsson - Ruin My Life (Lyrics).mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
